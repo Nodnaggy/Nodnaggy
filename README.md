@@ -10,3 +10,6 @@ Here are some infos abour me :
 - 🤔 I’m looking for help with nothing because I am a self-learner
 - 📫 How to reach me: You exactly know how
 - ⚡ Fun fact: I said I love Parrots, but in fact King-Fishers are way better !!
+
+TODO : 
+- 🚀 Starting tutos on my own Youtube Channel @Nodnaggy
